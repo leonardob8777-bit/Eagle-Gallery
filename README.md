@@ -1,5 +1,19 @@
 # Eagle Gallery
 
+## Card themes
+
+`catalogs/card-v1.json` lists the Wallet card themes shown in Eagle's Card screen.
+Each image lives in `card/themes/<id>.png` and must be exactly 1200x757 (Wallet's
+1.586 ratio). Adding or changing a theme here does not require a new Eagle IPA.
+
+Each entry in `themes` has `id`, `names` (en, es, zh-Hans, ru, vi), `category`,
+`categoryNames`, `image` (an absolute raw.githubusercontent.com URL under
+`card/themes/`), `sha256`, `byteCount` (at most 4 MiB), `width`, `height` and
+`source` (where the artwork came from). Eagle checks size, SHA-256 and pixel size
+before it shows or applies a theme. Likes use the `card` kind of the eagle-likes Worker.
+
+Run `python3 scripts/verify_card_catalog.py` before publishing.
+
 ## Passcode and Wallpapers catalogs
 
 `catalogs/passcode-v1.json` and `catalogs/wallpaper-v1.json` are the publisher-owned

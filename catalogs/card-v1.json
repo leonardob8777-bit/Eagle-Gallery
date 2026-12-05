@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "themes": [
+    {
+      "id": "chrome-fang",
+      "names": {
+        "en": "Chrome Fang",
+        "es": "Colmillo cromado",
+        "zh-Hans": "铬牙",
+        "ru": "Хромовый клык",
+        "vi": "Răng nanh chrome"
+      },
+      "category": "y2k",
+      "categoryNames": {
+        "en": "Y2K",
+        "es": "Y2K",
+        "zh-Hans": "Y2K",
+        "ru": "Y2K",
+        "vi": "Y2K"
+      },
+      "image": "https://raw.githubusercontent.com/leonardob8777-bit/Eagle-Gallery/main/card/themes/chrome-fang.png",
+      "sha256": "7f43057b0b5ed72317b3a88379010e2de568e9c9ef2e187baedcca07a8b7b48c",
+      "byteCount": 1380416,
+      "width": 1200,
+      "height": 757,
+      "source": "https://cl.pinterest.com/pin/1117737201299637189/"
+    },
+    {
+      "id": "blur-star",
+      "names": {
+        "en": "Blur Star",
+        "es": "Estrella difusa",
+        "zh-Hans": "朦胧之星",
+        "ru": "Размытая звезда",
+        "vi": "Ngôi sao mờ"
+      },
+      "category": "y2k",
+      "categoryNames": {
+        "en": "Y2K",
+        "es": "Y2K",
+        "zh-Hans": "Y2K",
+        "ru": "Y2K",
+        "vi": "Y2K"
+      },
+      "image": "https://raw.githubusercontent.com/leonardob8777-bit/Eagle-Gallery/main/card/themes/blur-star.png",
+      "sha256": "1e2c86df2e588b10963e178c233ffc2d72e2cf825875a15ae904ab07c3425d0b",
+      "byteCount": 824773,
+      "width": 1200,
+      "height": 757,
+      "source": "https://cl.pinterest.com/pin/697706167305639336/"
+    }
+  ]
+}
