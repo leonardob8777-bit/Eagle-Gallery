@@ -2,6 +2,25 @@
   "schemaVersion": 1,
   "wallpapers": [
     {
+      "id": "eagle-pack-cracks",
+      "name": "Pack Eagle · Grietas",
+      "names": {
+        "en": "Eagle Pack · Cracks",
+        "es": "Pack Eagle · Grietas",
+        "zh-Hans": "Eagle 套装 · 裂纹",
+        "ru": "Набор Eagle · Трещины",
+        "vi": "Bộ Eagle · Vết nứt"
+      },
+      "collection": "personal",
+      "url": "https://raw.githubusercontent.com/leonardob8777-bit/Eagle-Gallery/main/wallpapers/packages/eagle-pack-cracks.tendies",
+      "preview": "https://raw.githubusercontent.com/leonardob8777-bit/Eagle-Gallery/main/previews/wallpapers/eagle-pack-cracks.gif",
+      "stillPreview": "https://raw.githubusercontent.com/leonardob8777-bit/Eagle-Gallery/main/previews/wallpapers/eagle-pack-cracks.png",
+      "motionPreview": "https://raw.githubusercontent.com/leonardob8777-bit/Eagle-Gallery/main/previews/wallpapers/motion/eagle-pack-cracks.mp4",
+      "byteCount": 3899076,
+      "sha256": "841484242da5bf825be4d5934c839239f3b825b314b20327de1da6eebecf7f3a",
+      "minimumIOSMajor": 17
+    },
+    {
       "id": "eagle-swarm",
       "name": "Eagle Swarm",
       "names": {
