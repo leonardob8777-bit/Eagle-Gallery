@@ -5,6 +5,24 @@
   "repo_icon": null,
   "themes": [
     {
+      "id": "eagle-pack-cracks",
+      "name": "Pack Eagle · Grietas",
+      "names": {
+        "en": "Eagle Pack · Cracks",
+        "es": "Pack Eagle · Grietas",
+        "zh-Hans": "Eagle 套装 · 裂纹",
+        "ru": "Набор Eagle · Трещины",
+        "vi": "Bộ Eagle · Vết nứt"
+      },
+      "description": "Símbolos creativos para el código. Incluye las 10 teclas; no incluye fondo.",
+      "authors": "Eagle",
+      "version": "1",
+      "preview": "https://raw.githubusercontent.com/leonardob8777-bit/Eagle-Gallery/main/previews/passcode/symbols-v1/eagle-pack-cracks.jpg",
+      "url": "https://raw.githubusercontent.com/leonardob8777-bit/Eagle-Gallery/main/passcode/packages/eagle-pack-cracks-v1.passthm",
+      "byteCount": 404376,
+      "sha256": "1130db695060f31623ee758c15df909679d415f665a5a72465230717a890b4b7"
+    },
+    {
       "id": "stained-glass",
       "name": "Vitral",
       "names": {

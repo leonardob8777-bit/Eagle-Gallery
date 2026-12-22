@@ -2,6 +2,29 @@
   "schemaVersion": 1,
   "themes": [
     {
+      "id": "eagle-pack-cracks",
+      "names": {
+        "en": "Eagle Pack · Cracks",
+        "es": "Pack Eagle · Grietas",
+        "zh-Hans": "Eagle 套装 · 裂纹",
+        "ru": "Набор Eagle · Трещины",
+        "vi": "Bộ Eagle · Vết nứt"
+      },
+      "category": "eagle",
+      "categoryNames": {
+        "en": "Eagle",
+        "es": "Eagle",
+        "zh-Hans": "Eagle",
+        "ru": "Eagle",
+        "vi": "Eagle"
+      },
+      "image": "https://raw.githubusercontent.com/leonardob8777-bit/Eagle-Gallery/main/card/themes/eagle-pack-cracks.png",
+      "sha256": "87326bcda789aa22a909bd472a4a6310a7e9f80b13d1fcf427c03d3ca2cbbc72",
+      "byteCount": 480086,
+      "width": 1200,
+      "height": 757
+    },
+    {
       "id": "chrome-fang",
       "names": {
         "en": "Chrome Fang",
